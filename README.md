@@ -1,6 +1,8 @@
 # Velocity GP — 6 Tracks, 12 Cars, 3-Lap Races
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Absaa00/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Absaa00/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A complete, original top-down racing game for [make.fun](https://make.fun) — built for the **best-racing-game-20261202-2000** competition ("Make the best racing game"). It runs offline in a desktop browser from static files: no network request, no server, no API key. Keyboard and mouse.
 
