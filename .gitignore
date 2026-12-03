@@ -1,0 +1,12 @@
+# Velocity GP build ignores — local artefacts only, never part of the entry.
+out/
+dist/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*~
+.vscode/
+.idea/
